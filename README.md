@@ -4,6 +4,8 @@ Turn a verified retraction into an actionable review queue for a research team. 
 
 **Agentware 2026 · Research & Study · Python 3.10+ · standard library · MIT.**
 
+**Demo video (YouTube, unlisted, 19 seconds):** https://www.youtube.com/watch?v=2w5WX0nohIU
+
 ## Watch or run
 
 [Watch the recorded demonstration](demo/CiteLedger-demo.mp4) · [Open the standalone results page](demo/Review.html) · [Inspect the matching run trace](traces/recorded-run.jsonl)
