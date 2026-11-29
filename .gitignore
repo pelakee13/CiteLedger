@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+runs/
+*.sqlite*
+*.mp4
+!demo/CiteLedger-demo.mp4

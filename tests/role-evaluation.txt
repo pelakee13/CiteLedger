@@ -1,0 +1,6 @@
+Exact role: 12/16. Missed evidence or ambiguous by historical suppression: 0/16.
+ambiguous    -> ambiguous    4
+evidence     -> ambiguous    2
+evidence     -> evidence     4
+historical   -> ambiguous    2
+historical   -> historical   4

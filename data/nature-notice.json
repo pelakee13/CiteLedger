@@ -1,0 +1,9 @@
+{
+  "provenance": "Manually normalized publisher notice, cross-checked against PubMed PMID 36163290. This is an offline example, not a saved Crossref response.",
+  "publisher_url": "https://www.nature.com/articles/s41586-022-05294-9",
+  "corroborating_url": "https://pubmed.ncbi.nlm.nih.gov/36163290/",
+  "message": {
+    "DOI": "10.1038/s41586-022-05294-9",
+    "update-to": [{"type":"retraction","DOI":"10.1038/s41586-020-2801-z"}]
+  }
+}

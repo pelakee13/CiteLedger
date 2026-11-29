@@ -1,0 +1,24 @@
+test_independent_sentences_and_exact_doi (test_agent.DecisionTests.test_independent_sentences_and_exact_doi) ... ok
+test_instruction_like_text (test_agent.DecisionTests.test_instruction_like_text) ... ok
+test_mixed_history_not_suppressed (test_agent.DecisionTests.test_mixed_history_not_suppressed) ... ok
+test_mixed_sources (test_agent.DecisionTests.test_mixed_sources) ... ok
+test_wrapped_prose (test_agent.DecisionTests.test_wrapped_prose) ... ok
+test_bad_input_rolls_back (test_agent.IntegrationTests.test_bad_input_rolls_back) ... ok
+test_concurrent_delivery (test_agent.IntegrationTests.test_concurrent_delivery) ... ok
+test_fenced_example_ignored (test_agent.IntegrationTests.test_fenced_example_ignored) ... ok
+test_kill_midrun (test_agent.IntegrationTests.test_kill_midrun) ... ok
+test_rerun_and_queue (test_agent.IntegrationTests.test_rerun_and_queue) ... ok
+test_conflicting_targets (test_agent.SourceTests.test_conflicting_targets) ... ok
+test_explicit_relation (test_agent.SourceTests.test_explicit_relation) ... ok
+test_mixed_update_same_target_accepts_retraction (test_agent.SourceTests.test_mixed_update_same_target_accepts_retraction) ... ok
+test_network_failure_is_visible (test_agent.SourceTests.test_network_failure_is_visible) ... ok
+test_no_self_relation (test_agent.SourceTests.test_no_self_relation) ... ok
+test_offline_unknown (test_agent.SourceTests.test_offline_unknown) ... ok
+test_other_notices (test_agent.SourceTests.test_other_notices) ... ok
+test_untrusted_url (test_agent.SourceTests.test_untrusted_url) ... ok
+test_wrong_notice (test_agent.SourceTests.test_wrong_notice) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 2.086s
+
+OK
